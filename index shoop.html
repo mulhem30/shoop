@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mulhem Studio — متجر رقمي محترف</title>
+  <meta name="description" content="متجر رقمي أنيق لبيع القوالب، الواجهات، والأصول الإبداعية." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shoop.css" />
+</head>
+<body class="theme-auto">
+  <!-- ====== Navbar ====== -->
+  <header class="nav glass">
+    <div class="nav__brand">
+      <img src="assets/lg.svg" alt="Mulhem Logo" class="logo">
+      <span>Mulhem | مُلهم</span>
+    </div>
+    <nav class="nav__links">
+      <a href="#products" data-i18n="nav_products">المنتجات</a>
+      <a href="#categories" data-i18n="nav_categories">التصنيفات</a>
+      <a href="#features" data-i18n="nav_features">المزايا</a>
+      <a href="#testimonials" data-i18n="nav_testimonials">قالوا عنا</a>
+      <a href="#faq" data-i18n="nav_faq">الأسئلة</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="btn icon" id="themeToggle" aria-label="Toggle theme" title="الوضع الداكن/الفاتح">
+        <span class="i-sun">☀️</span><span class="i-moon">🌙</span>
+      </button>
+      <button class="btn icon" id="langToggle" aria-label="Toggle language" title="AR / EN">ع/En</button>
+      <a class="btn primary" href="#products" data-i18n="cta_explore">تصفّح المنتجات</a>
+    </div>
+    <button class="nav__burger" id="burger" aria-label="Menu">≡</button>
+  </header>
+
+  <!-- ====== Hero (بلا أي ذكر لواتساب) ====== -->
+  <section class="hero spotlight">
+    <div class="hero__content">
+      <p class="eyebrow" data-i18n="hero_eyebrow">متجر رقمي فخم</p>
+      <h1 class="hero__title" data-i18n="hero_title">
+        نبني أصولًا رقمية تُبهر <span class="gradtxt">وتبيع</span>
+      </h1>
+      <p class="hero__subtitle" data-i18n="hero_subtitle">
+        قوالب مواقع، واجهات UI/UX، عناصر برمجية جاهزة — صُممت بعناية لتزيد التحويل وتقلل وقت التطوير.
+      </p>
+      <div class="hero__cta">
+        <a href="#products" class="btn primary" data-i18n="btn_shopnow">ابدأ التسوّق الآن</a>
+        <a href="#features" class="btn ghost" data-i18n="btn_learn">اعرف أكثر</a>
+      </div>
+      <ul class="hero__badges">
+        <li>⚡ تسليم فوري</li>
+        <li>🔒 حماية للملفات</li>
+        <li>💳 دفع آمن</li>
+      </ul>
+    </div>
+    <div class="hero__visual">
+      <div class="hero-card glass">
+        <div class="dots"></div>
+        <h3>UI Pack — Nova</h3>
+        <p>١٢٠+ كومبوننت | Figma + HTML/CSS</p>
+        <div class="price"><span>139</span> ر.س</div>
+      </div>
+      <div class="hero-card glass tilt">
+        <div class="dots"></div>
+        <h3>Landing Starter</h3>
+        <p>5 تصاميم هبوط | جاهز للنشر</p>
+        <div class="price"><span>89</span> ر.س</div>
+      </div>
+    </div>
+    <div class="noise"></div>
+  </section>
+
+  <!-- ====== Categories ====== -->
+  <section id="categories" class="section">
+    <div class="section__head">
+      <h2 data-i18n="cat_title">تصفّح حسب التصنيف</h2>
+      <p data-i18n="cat_sub">اختر مجال يناسبك — كل عنصر مُلمّع وجاهز للعمل.</p>
+    </div>
+    <div class="grid cats">
+      <a class="cat-card" href="#products" data-filter="figma">
+        <span class="emoji">🎨</span>
+        <h3>Figma UI</h3>
+        <p>أنظمة تصميم، مكوّنات، قوالب تدفُّق.</p>
+      </a>
+      <a class="cat-card" href="#products" data-filter="html">
+        <span class="emoji">💻</span>
+        <h3>HTML/CSS</h3>
+        <p>واجهات إنتاجية نظيفة وسريعة.</p>
+      </a>
+      <a class="cat-card" href="#products" data-filter="js">
+        <span class="emoji">⚙️</span>
+        <h3>JavaScript</h3>
+        <p>مكتبات مصغّرة وويدجت جاهزة.</p>
+      </a>
+      <a class="cat-card" href="#products" data-filter="brand">
+        <span class="emoji">✨</span>
+        <h3>هوية & شعارات</h3>
+        <p>كِت هوية مع ملفات قابلة للتعديل.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ====== Products ====== -->
+  <section id="products" class="section">
+    <div class="section__head">
+      <h2 data-i18n="prod_title">منتجات مختارة</h2>
+      <p data-i18n="prod_sub">كل منتج يتضمن تحديثات مدى الحياة ودليل استخدام مختصر.</p>
+      <div class="filters">
+        <button class="chip is-active" data-filter="all">الكل</button>
+        <button class="chip" data-filter="figma">Figma</button>
+        <button class="chip" data-filter="html">HTML/CSS</button>
+        <button class="chip" data-filter="js">JavaScript</button>
+        <button class="chip" data-filter="brand">Brand</button>
+      </div>
+    </div>
+
+    <div class="grid products" id="productGrid">
+      <!-- بطاقة منتج نموذجية -->
+      <article class="card product" data-tags="figma">
+        <div class="card__media shimmer">
+          <img loading="lazy" src="assets/p1.jpg" alt="Nova UI Pack" />
+          <span class="tag">جديد</span>
+        </div>
+        <div class="card__body">
+          <h3>Nova UI Pack</h3>
+          <p>120+ كومبوننت، نظام ألوان، متغيرات، Auto-layout.</p>
+          <div class="meta">
+            <span>شامل ملفات Figma</span>
+            <span>تحديثات مجانية</span>
+          </div>
+          <div class="card__foot">
+            <div class="price"><span>139</span> ر.س</div>
+            <button class="btn small primary buy" data-id="1">شراء فوري</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product" data-tags="html">
+        <div class="card__media">
+          <img loading="lazy" src="assets/p2.jpg" alt="Landing Starter" />
+          <span class="tag">خصم 20%</span>
+        </div>
+        <div class="card__body">
+          <h3>Landing Starter</h3>
+          <p>5 صفحات هبوط احترافية، نظيفة وجاهزة للنشر.</p>
+          <div class="meta">
+            <span>HTML/CSS جاهز</span>
+            <span>Performance A</span>
+          </div>
+          <div class="card__foot">
+            <div class="price"><del>89</del> <span>71</span> ر.س</div>
+            <button class="btn small primary buy" data-id="2">شراء فوري</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product" data-tags="js">
+        <div class="card__media">
+          <img loading="lazy" src="assets/p3.jpg" alt="Smart Components JS" />
+        </div>
+        <div class="card__body">
+          <h3>Smart Components JS</h3>
+          <p>ويدجت مودال، توست، ستيبر، وكاروسيل بحجم صغير.</p>
+          <div class="meta">
+            <span>Vanilla JS</span>
+            <span>Tree-shakable</span>
+          </div>
+          <div class="card__foot">
+            <div class="price"><span>59</span> ر.س</div>
+            <button class="btn small primary buy" data-id="3">شراء فوري</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product" data-tags="brand">
+        <div class="card__media">
+          <img loading="lazy" src="assets/p4.jpg" alt="Brand Starter Kit" />
+        </div>
+        <div class="card__body">
+          <h3>Brand Starter Kit</h3>
+          <p>شعار + ألوان + أنماط + ملفات قابلة للتعديل.</p>
+          <div class="meta">
+            <span>SVG/AI/PNG</span>
+            <span>دليل مختصر</span>
+          </div>
+          <div class="card__foot">
+            <div class="price"><span>99</span> ر.س</div>
+            <button class="btn small primary buy" data-id="4">شراء فوري</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====== Features ====== -->
+  <section id="features" class="section features">
+    <div class="section__head">
+      <h2 data-i18n="feat_title">ليش متجر مُلهم مختلف؟</h2>
+      <p data-i18n="feat_sub">نركّز على النتيجة: تجربة مستخدم تبهر… وبيع أسرع.</p>
+    </div>
+    <div class="grid feats">
+      <div class="feat glass">
+        <div class="icon">⚡</div>
+        <h3>سرعة + أداء</h3>
+        <p>كود نظيف، صور محسّنة، وتحميل كسول للصور.</p>
+      </div>
+      <div class="feat glass">
+        <div class="icon">🔒</div>
+        <h3>حماية ملفات</h3>
+        <p>روابط تنزيل زمنية + علامات مائية اختيارية.</p>
+      </div>
+      <div class="feat glass">
+        <div class="icon">🧩</div>
+        <h3>قابلية تخصيص</h3>
+        <p>متغيرات CSS للألوان والمسافات والخامات.</p>
+      </div>
+      <div class="feat glass">
+        <div class="icon">💳</div>
+        <h3>جاهز للمدفوعات</h3>
+        <p>اربط بوابة الدفع المفضلة لديك بسهولة.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Testimonials Slider ====== -->
+  <section id="testimonials" class="section">
+    <div class="section__head">
+      <h2 data-i18n="testi_title">قالوا عنّا</h2>
+    </div>
+    <div class="carousel" id="carousel">
+      <figure class="tcard glass is-active">
+        <blockquote>“التصاميم جاهزة حرفيًا للنشر. اختصرت علي أيام.”</blockquote>
+        <figcaption>— نوف • مصممة واجهات</figcaption>
+      </figure>
+      <figure class="tcard glass">
+        <blockquote>“سرعة الموقع والهوفرات خرافية. أحسّه براند عالمي.”</blockquote>
+        <figcaption>— خالد • مطوّر ويب</figcaption>
+      </figure>
+      <figure class="tcard glass">
+        <blockquote>“المنتجات مدروسة… ما أحتاج أعدل كثير بعد الشراء.”</blockquote>
+        <figcaption>— ريم • صاحبة نشاط رقمي</figcaption>
+      </figure>
+    </div>
+    <div class="carousel__dots" id="carouselDots"></div>
+  </section>
+
+  <!-- ====== FAQ ====== -->
+  <section id="faq" class="section">
+    <div class="section__head">
+      <h2 data-i18n="faq_title">الأسئلة الشائعة</h2>
+    </div>
+    <details class="faq">
+      <summary>هل المنتجات رقمية بالكامل؟</summary>
+      <p>نعم. بعد الدفع يصلك رابط تنزيل فوري، ويُحفظ بالحساب.</p>
+    </details>
+    <details class="faq">
+      <summary>هل أستطيع استخدام المنتج لأكثر من مشروع؟</summary>
+      <p>الرخصة القياسية لمشروع واحد. اطلب رخصة موسّعة إن احتجت.</p>
+    </details>
+    <details class="faq">
+      <summary>طرق الدفع المتاحة؟</summary>
+      <p>بطاقات، Apple Pay، STC Pay (بعد الربط ببوابتك).</p>
+    </details>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <div class="nav__brand">
+          <img src="assets/lg.svg" class="logo" alt="">
+          <span>Mulhem Studio</span>
+        </div>
+        <p>أصول رقمية تُبهر وتبيع — بأعلى معايير UX/UI.</p>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <ul>
+          <li><a href="#products">المنتجات</a></li>
+          <li><a href="#features">المزايا</a></li>
+          <li><a href="#faq">الأسئلة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><a href="#" id="whLink">واتساب مباشر</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> Mulhem — كل الحقوق محفوظة.</p>
+  </footer>
+
+  <!-- ====== Floating WhatsApp (مش في الهيرو) ====== -->
+  <a class="floating-wh" id="floatingWh" aria-label="WhatsApp chat" target="_blank" rel="noopener">🟢</a>
+
+  <!-- ====== Quick Buy Modal ====== -->
+  <dialog id="quickBuy">
+    <form method="dialog" class="modal">
+      <button class="modal__close" aria-label="Close">×</button>
+      <div class="modal__body">
+        <h3 id="qbTitle">عنوان المنتج</h3>
+        <p class="muted">سعر: <span id="qbPrice">—</span> ر.س</p>
+        <label class="field">
+          <span>بريدك الإلكتروني</span>
+          <input type="email" required placeholder="name@email.com">
+        </label>
+        <button class="btn primary block" id="qbPay">إتمام الدفع</button>
+        <p class="mini muted">* محاكاة دفع — اربطي بوابتك لاحقًا.</p>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="shoop.js"></script>
+</body>
+</html>
